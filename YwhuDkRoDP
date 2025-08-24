@@ -1,0 +1,19 @@
+```python
+import random
+
+questions = ["What is the capital of France?", 
+             "What year did World War II end?", 
+             "Who wrote the famous novel 'Pride and Prejudice'?",
+             "What is the largest planet in our solar system?"]
+
+random_question = random.choice(questions)
+print(random_question)
+
+answers = {"Paris": "What is the capital of France?", 
+           "1945": "What year did World War II end?", 
+           "Jane Austen": "Who wrote the famous novel 'Pride and Prejudice'?",
+           "Jupiter": "What is the largest planet in our solar system?"}
+
+correct_answer = answers[random_question]
+print(correct_answer)
+```
